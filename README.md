@@ -1,6 +1,6 @@
 # CarGurus.com US Vehicle Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-16.3M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carguruscom)
+![Updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-16.4M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carguruscom)
 
 Daily sample of U.S. used car listings from CarGurus.com with deal ratings, vehicle specs, mileage, dealer info, and market positioning data.
 
@@ -21,7 +21,7 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 
 
-> **16,338,056** total records from 2025-12-07 to 2026-12-13, **up to 30,000** rows in this sample (0.18% of full dataset).
+> **16,405,463** total records from 2025-12-07 to 2026-12-20, **up to 30,000** rows in this sample (0.18% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](car-listings/chart-growth.svg)
@@ -108,13 +108,13 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| FAIR_PRICE | 4,663,427 | `██████░░░░░░░░░░░░░░` 28.5% |
-| NA | 3,545,696 | `████░░░░░░░░░░░░░░░░` 21.7% |
-| GOOD_PRICE | 3,354,822 | `████░░░░░░░░░░░░░░░░` 20.5% |
-| GREAT_PRICE | 2,126,084 | `███░░░░░░░░░░░░░░░░░` 13.0% |
-| POOR_PRICE | 1,544,314 | `██░░░░░░░░░░░░░░░░░░` 9.5% |
-| OVERPRICED | 934,351 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
-| OUTLIER | 169,362 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
+| FAIR_PRICE | 4,675,958 | `██████░░░░░░░░░░░░░░` 28.5% |
+| NA | 3,566,755 | `████░░░░░░░░░░░░░░░░` 21.7% |
+| GOOD_PRICE | 3,372,563 | `████░░░░░░░░░░░░░░░░` 20.6% |
+| GREAT_PRICE | 2,135,970 | `███░░░░░░░░░░░░░░░░░` 13.0% |
+| POOR_PRICE | 1,547,730 | `██░░░░░░░░░░░░░░░░░░` 9.4% |
+| OVERPRICED | 935,934 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| OUTLIER | 170,556 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
 
 </details>
 
@@ -125,16 +125,16 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| crossover | 5,654,185 | `███████░░░░░░░░░░░░░` 34.7% |
-| sedan | 3,292,990 | `████░░░░░░░░░░░░░░░░` 20.2% |
-| pickup_truck | 2,908,150 | `████░░░░░░░░░░░░░░░░` 17.8% |
-| suv | 2,733,081 | `███░░░░░░░░░░░░░░░░░` 16.8% |
-| coupe | 439,085 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
-| minivan | 356,423 | `░░░░░░░░░░░░░░░░░░░░` 2.2% |
-| hatchback | 346,486 | `░░░░░░░░░░░░░░░░░░░░` 2.1% |
-| van | 225,509 | `░░░░░░░░░░░░░░░░░░░░` 1.4% |
-| convertible | 192,051 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
-| wagon | 158,258 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
+| crossover | 5,677,390 | `███████░░░░░░░░░░░░░` 34.7% |
+| sedan | 3,306,467 | `████░░░░░░░░░░░░░░░░` 20.2% |
+| pickup_truck | 2,920,608 | `████░░░░░░░░░░░░░░░░` 17.8% |
+| suv | 2,744,569 | `███░░░░░░░░░░░░░░░░░` 16.8% |
+| coupe | 440,719 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
+| minivan | 357,884 | `░░░░░░░░░░░░░░░░░░░░` 2.2% |
+| hatchback | 348,024 | `░░░░░░░░░░░░░░░░░░░░` 2.1% |
+| van | 226,214 | `░░░░░░░░░░░░░░░░░░░░` 1.4% |
+| convertible | 192,717 | `░░░░░░░░░░░░░░░░░░░░` 1.2% |
+| wagon | 158,912 | `░░░░░░░░░░░░░░░░░░░░` 1.0% |
 
 </details>
 
@@ -145,14 +145,14 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Gasoline | 13,639,643 | `█████████████████░░░` 84.6% |
-| Hybrid | 891,930 | `█░░░░░░░░░░░░░░░░░░░` 5.5% |
-| Flex Fuel Vehicle | 637,657 | `█░░░░░░░░░░░░░░░░░░░` 4.0% |
-| Electric | 431,566 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
-| Diesel | 274,889 | `░░░░░░░░░░░░░░░░░░░░` 1.7% |
-| Biodiesel | 248,649 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
-| Fuel Cell | 1,564 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| Compressed Natural Gas | 498 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| Gasoline | 13,695,060 | `█████████████████░░░` 84.6% |
+| Hybrid | 896,028 | `█░░░░░░░░░░░░░░░░░░░` 5.5% |
+| Flex Fuel Vehicle | 640,231 | `█░░░░░░░░░░░░░░░░░░░` 4.0% |
+| Electric | 433,768 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
+| Diesel | 276,185 | `░░░░░░░░░░░░░░░░░░░░` 1.7% |
+| Biodiesel | 249,632 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
+| Fuel Cell | 1,566 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| Compressed Natural Gas | 501 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 | Propane | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
@@ -164,9 +164,9 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| USED | 15,079,719 | `██████████████████░░` 92.3% |
-| CPO | 1,257,897 | `██░░░░░░░░░░░░░░░░░░` 7.7% |
-| NEW | 440 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| USED | 15,142,347 | `██████████████████░░` 92.3% |
+| CPO | 1,262,677 | `██░░░░░░░░░░░░░░░░░░` 7.7% |
+| NEW | 442 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -177,16 +177,16 @@ Sample of U.S. CarGurus.com vehicle listings with deal ratings, specs, mileage, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| TX | 1,696,911 | `████░░░░░░░░░░░░░░░░` 19.8% |
-| CA | 1,450,587 | `███░░░░░░░░░░░░░░░░░` 16.9% |
-| FL | 1,300,657 | `███░░░░░░░░░░░░░░░░░` 15.1% |
-| OH | 666,984 | `██░░░░░░░░░░░░░░░░░░` 7.8% |
-| IL | 646,663 | `██░░░░░░░░░░░░░░░░░░` 7.5% |
-| NC | 629,755 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
-| GA | 599,334 | `█░░░░░░░░░░░░░░░░░░░` 7.0% |
-| PA | 572,672 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
-| NY | 520,779 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
-| VA | 506,208 | `█░░░░░░░░░░░░░░░░░░░` 5.9% |
+| TX | 1,704,330 | `████░░░░░░░░░░░░░░░░` 19.8% |
+| CA | 1,455,885 | `███░░░░░░░░░░░░░░░░░` 16.9% |
+| FL | 1,306,294 | `███░░░░░░░░░░░░░░░░░` 15.1% |
+| OH | 669,694 | `██░░░░░░░░░░░░░░░░░░` 7.8% |
+| IL | 649,437 | `██░░░░░░░░░░░░░░░░░░` 7.5% |
+| NC | 632,109 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| GA | 602,067 | `█░░░░░░░░░░░░░░░░░░░` 7.0% |
+| PA | 575,094 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
+| NY | 522,739 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| VA | 508,345 | `█░░░░░░░░░░░░░░░░░░░` 5.9% |
 
 </details>
 
@@ -205,11 +205,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Car Listings
 
 
-[Great Deal Rated Listings](https://rebrowser.net/products/datasets/carguruscom/car-listings/views/great-deal-listings) — 2,090,921 records
+[Great Deal Rated Listings](https://rebrowser.net/products/datasets/carguruscom/car-listings/views/great-deal-listings) — 2,095,147 records
 
 ↳ `[{"field":"dealRatingKey","op":"is","value":"GREAT_PRICE"},{"sort":"price ASC"}]`
 
-[Used Vehicle Listings](https://rebrowser.net/products/datasets/carguruscom/car-listings/views/used-vehicle-listings) — 14,607,260 records
+[Used Vehicle Listings](https://rebrowser.net/products/datasets/carguruscom/car-listings/views/used-vehicle-listings) — 14,626,683 records
 
 ↳ `[{"field":"vehicleCondition","op":"is","value":"USED"},{"sort":"_lastSeenAt DESC"}]`
 
