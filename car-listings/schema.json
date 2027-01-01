@@ -38,7 +38,7 @@
     "name": "price",
     "type": "float",
     "description": "Listed price in USD",
-    "fillRate": 85,
+    "fillRate": 86,
     "premium": true
   },
   {
@@ -52,7 +52,7 @@
     "name": "priceDifferential",
     "type": "float",
     "description": "Difference between listed and expected price (positive = overpriced)",
-    "fillRate": 80,
+    "fillRate": 81,
     "premium": false
   },
   {
@@ -220,14 +220,14 @@
     "name": "images",
     "type": "array",
     "description": "Array of highest resolution image URLs",
-    "fillRate": 81,
+    "fillRate": 82,
     "premium": true
   },
   {
     "name": "imagesCount",
     "type": "float",
     "description": "Number of listing images",
-    "fillRate": 81,
+    "fillRate": 82,
     "premium": false
   },
   {
